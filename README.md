@@ -9,6 +9,6 @@ Ideally the alt-text would be developed also in JavaScript and interact directly
 The browser extension is currently configured to be run on chrome locally through its Chrome Developer tool, which allows the user who has the file to add the extension to their chrome. To do this they should download the src files, go to the chrome extensions tab and click ‘load an unpacked extension’, selecting to upload these files. Then the extension should be added to the user’s chrome.
 
 # Demo Instructions 
-After the extension has been installed, simply visit any webpage and activate the extension. Our extension will go through the images, highlighting the images it is changing and then display all images in the popup with their new alt text.
+After the extension has been installed, you must go into the terminal and run server.py from inside the src folder. After it has started successfully, simply visit any webpage and activate the extension. Our extension will go through the images, highlighting the images it is changing and then display all images in the popup with their new alt text.
 
 Contributors Arad Joliny, Catherine Currie, Amy Easson, Eva Tisc
